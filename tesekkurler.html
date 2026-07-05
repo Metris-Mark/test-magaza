@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siparişiniz Alındı — Nüans Parfüm</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', -apple-system, sans-serif; background: #faf8f5; color: #1a1a1a;
+           min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; }
+    .box { background: #fff; border-radius: 20px; box-shadow: 0 4px 24px rgba(0,0,0,.08);
+           padding: 48px 36px; text-align: center; max-width: 440px; }
+    .box .emoji { font-size: 56px; }
+    h1 { font-size: 24px; margin-top: 16px; }
+    p { color: #888; margin-top: 10px; font-size: 15px; line-height: 1.6; }
+    .order { background: #f6f4f0; border-radius: 12px; padding: 14px; margin-top: 20px; font-size: 14px; }
+    a { display: inline-block; margin-top: 24px; background: #1a1a1a; color: #fff; text-decoration: none;
+        padding: 12px 28px; border-radius: 12px; font-weight: 600; font-size: 14px; }
+    .note { font-size: 12px; color: #b09b52; margin-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="emoji">🎉</div>
+    <h1>Siparişiniz Alındı!</h1>
+    <p>Bu sayfa, gerçek bir mağazanın &quot;teşekkürler&quot; sayfasını temsil eder.</p>
+    <div class="order">Rose Absolue EDP 50ml — <strong>₺1.450</strong></div>
+    <a href="index.html">← Mağazaya Dön</a>
+    <p class="note">Bu sayfa açıldığı anda Metris Mark satış takip kodu çalıştı — botla konuşmuş
+    bir ziyaretçiysen bu &quot;satın alma&quot; panele gerçek satış olarak işlendi.</p>
+  </div>
+
+  <!-- Metris Mark Satış Takip Kodu -->
+  <script src="https://metris-mark.vercel.app/widget/track.js"
+    data-widget-key="1949d832-e7b9-4411-9e12-b7306a78423f"
+    data-value="1450"
+    defer>
+  </script>
+</body>
+</html>

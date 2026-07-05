@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nüans Parfüm — Test Mağazası</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', -apple-system, sans-serif; color: #1a1a1a; background: #faf8f5; }
+    header { background: #1a1a1a; color: #fff; padding: 16px 24px; display: flex; justify-content: space-between; align-items: center; }
+    header .logo { font-weight: 700; font-size: 18px; letter-spacing: 1px; }
+    header nav a { color: #ccc; text-decoration: none; margin-left: 18px; font-size: 14px; }
+    .hero { text-align: center; padding: 70px 24px 50px; background: linear-gradient(160deg, #f3ede4, #faf8f5); }
+    .hero h1 { font-size: clamp(28px, 5vw, 44px); font-weight: 800; }
+    .hero p { color: #777; margin-top: 12px; font-size: 16px; }
+    .badge { display: inline-block; background: #1a1a1a; color: #fff; font-size: 12px; padding: 4px 12px; border-radius: 99px; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; max-width: 960px; margin: 40px auto; padding: 0 24px 60px; }
+    .card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
+    .card .img { height: 180px; display: flex; align-items: center; justify-content: center; font-size: 64px; }
+    .card:nth-child(1) .img { background: linear-gradient(135deg, #dbeafe, #e0f2fe); }
+    .card:nth-child(2) .img { background: linear-gradient(135deg, #fce7f3, #fde2e4); }
+    .card:nth-child(3) .img { background: linear-gradient(135deg, #ede9fe, #e0e7ff); }
+    .card .body { padding: 16px; }
+    .card h3 { font-size: 16px; }
+    .card p { color: #999; font-size: 13px; margin-top: 4px; }
+    .card .price { font-weight: 800; margin-top: 10px; font-size: 18px; }
+    .hint { max-width: 620px; margin: 0 auto 80px; background: #fff8e6; border: 1px solid #f5e3ad; border-radius: 14px; padding: 18px 22px; font-size: 14px; color: #7a5d00; line-height: 1.6; }
+    .hint strong { color: #5c4600; }
+    footer { text-align: center; color: #bbb; font-size: 12px; padding: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">NÜANS PARFÜM</div>
+    <nav><a href="#">Koleksiyon</a><a href="#">Hakkımızda</a><a href="tesekkurler.html">Sepet</a></nav>
+  </header>
+
+  <section class="hero">
+    <span class="badge">Metris Mark — Widget Test Sayfası</span>
+    <h1>Kokunu Keşfet</h1>
+    <p>Bu, Metris Mark satış asistanının gerçek bir dış sitede çalışmasını test etmek için kurulmuş örnek mağazadır.</p>
+  </section>
+
+  <div class="grid">
+    <div class="card"><div class="img">🌊</div><div class="body"><h3>Aqua Verde</h3><p>Ferah · Günlük · EDT</p><div class="price">₺950</div></div></div>
+    <div class="card"><div class="img">🌹</div><div class="body"><h3>Rose Absolue</h3><p>Çiçeksi · Zarif · EDP</p><div class="price">₺1.450</div></div></div>
+    <div class="card"><div class="img">🌙</div><div class="body"><h3>Oud Noir</h3><p>Oryantal · Akşam · Parfum</p><div class="price">₺2.200</div></div></div>
+  </div>
+
+  <div class="hint">
+    <strong>Test talimatı:</strong> Sağ alttaki 💬 baloncuğa dokun. Rıza ekranını onayla, botla parfüm hakkında konuş.
+    Ürün kartı önerince karta dokunup ürün sayfasının açıldığını gör. Sonra üstteki <strong>Sepet</strong> bağlantısına giderek
+    satın alma takibinin çalıştığını test edebilirsin.
+  </div>
+
+  <footer>Bu bir test sayfasıdır — gerçek satış yapılmaz. © Nüans Parfüm</footer>
+
+  <!-- Metris Mark Satış Asistanı -->
+  <script src="https://metris-mark.vercel.app/widget/widget.js"
+    data-widget-key="1949d832-e7b9-4411-9e12-b7306a78423f"
+    data-bot-name="Selin"
+    defer>
+  </script>
+</body>
+</html>
